@@ -1,5 +1,6 @@
 APClips
 Airliners
+AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
@@ -15,6 +16,7 @@ Hubski
 Instapaper
 Linktree
 ObservableHQ
+Odysee
 PCGamer
 Rarible
 Realmeye
@@ -35,6 +37,7 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
