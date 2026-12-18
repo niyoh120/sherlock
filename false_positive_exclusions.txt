@@ -9,6 +9,7 @@ Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
+F3.cool
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -45,4 +46,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
