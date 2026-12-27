@@ -5,6 +5,7 @@ Apple Discussions
 Archive.org
 BabyRu
 Blogger
+Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -12,6 +13,7 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerRank
 Hashnode
 Hubski
 Instapaper
